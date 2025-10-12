@@ -2,7 +2,7 @@
 
 $queue = [];
 
-function read_line_teim() {
+function read_line_trim() {
     $line = fgets(STDIN);
     if ($line === false) return false;
     return trim($line);
