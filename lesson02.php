@@ -38,7 +38,7 @@ while (true) {
 
     if ($mode == "1") {
         echo "Pushする値を入力してください: ";
-        $date = trim(fgets(STDIN));
+        $data = trim(fgets(STDIN));
         push($stack, $data);
 
     } elseif ($mode == "2") {
